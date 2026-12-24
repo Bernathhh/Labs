@@ -1,0 +1,832 @@
+/*
+Theme Name: Моя первая тема
+Author: Бернат Павел
+Description: Тема WordPress для лабораторной работы №8 на основе макета Qatalog (Вариант 4).
+Version: 1.0
+*/
+
+/* Базовые настройки и сброс стандартных отступов */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+ul {
+    list-style: none; /* убираем маркеры у списков */
+}
+
+a {
+    color: inherit;
+    text-decoration: none; /* ссылки без подчёркивания */
+}
+
+img {
+    display: block;
+    max-width: 100%; /* картинки подстраиваются под ширину блока */
+    height: auto;
+}
+
+/* Основной шрифт, фон и межстрочный интервал страницы */
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    background: #292929;
+    color: #fffef8;
+    line-height: 1.5; /* межстрочный отступ, чтобы текст не слипался */
+}
+
+.container {
+    max-width: 1440px;
+    margin: 0 auto; /* центрируем контент по ширине окна */
+    padding: 0 64px; /* боковые отступы шириной 64px как на полотне 1440px */
+}
+
+/* Кнопки */
+.btn {
+    display: inline-block;
+    background: #1938d5;
+    color: #fff;
+    border-radius: 12px;
+    padding: 12px 24px;
+    font-size: 17px;
+    line-height: 24px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #0061ff; /* подсветка при наведении */
+}
+
+.btn-cta {
+    padding: 12px 24px;
+    font-size: 24px;
+    line-height: 32px;
+}
+
+/* Шапка (высота задаётся содержимым и вертикальными отступами) */
+.header {
+    padding: 16px 0;
+}
+
+.header-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* логотип слева, меню справа */
+}
+
+.nav,
+.nav-list {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    font-size: 17px;
+    line-height: 24px;
+}
+
+.nav-login {
+    font-size: 16px;
+}
+
+.nav-hub {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav a:hover {
+    color: #1cffe4;
+}
+
+.nav a.btn:hover,
+.nav-list li.btn a:hover {
+    color: #fff;
+    background: #0061ff;
+}
+
+.nav-list li.btn {
+    background: none;
+    padding: 0;
+}
+
+.nav-list li.btn a {
+    display: inline-block;
+    background: #1938d5;
+    color: #fff;
+    border-radius: 12px;
+    padding: 12px 24px;
+}
+
+/* Кнопка мобильного меню (скрыта на больших экранах) */
+.burger {
+    display: none;
+    width: 32px;
+    height: 24px;
+    position: relative;
+    cursor: pointer; /* иконка руки при наведении */
+}
+
+.burger span,
+.burger span::before,
+.burger span::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: #fff;
+}
+
+.burger span {
+    top: 10px;
+}
+
+.burger span::before {
+    top: -8px; /* верхняя полоска кнопки */
+}
+
+.burger span::after {
+    top: 8px; /* нижняя полоска кнопки */
+}
+
+/* Главный экран */
+.hero {
+    padding-top: 145px;
+    border-bottom: 1px solid #3e3e3e;
+}
+
+.hero h1 {
+    max-width: 826px;
+    margin: 0 auto 39px;
+    text-align: center;
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 48px;
+}
+
+.hero-img {
+    width: 100%;
+    max-width: 1312px;
+    margin: 0 auto;
+}
+
+/* Общие заголовки секций */
+.title {
+    text-align: center;
+    font-size: 39px;
+    font-weight: 400;
+    line-height: 48px;
+    margin-bottom: 16px;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 31px;
+    line-height: 40px;
+    color: #949494;
+}
+
+/* Пресса и карточки отзывов */
+.testimonials {
+    padding-top: 47px;
+}
+
+.press {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 23px;
+    margin-bottom: 126px;
+}
+
+.testimonials .subtitle {
+    margin-bottom: 64px;
+}
+
+/* Карточки отзывов в 3 равные колонки */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.card {
+    border-radius: 16px;
+    padding: 32px;
+    min-height: 390px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-dark {
+    background: #555151;
+    color: #949494;
+}
+
+.card-dark-alt {
+    background: #555152;
+    color: #949494;
+}
+
+.card-cyan {
+    background: #1cffe4; /* выделенная центральная карточка */
+    color: #292929;
+}
+
+.card p {
+    font-size: 24px;
+    line-height: 32px;
+    margin: 24px 0;
+}
+
+.author {
+    font-size: 17px;
+    line-height: 24px;
+}
+
+.author span {
+    font-size: 16px;
+}
+
+.dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 64px;
+}
+
+.dots span {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #949494;
+}
+
+.dots span.active {
+    width: 24px;
+    height: 8px;
+    border-radius: 4px;
+    background: #fffef8; /* активный индикатор */
+}
+
+/* Сетка иконок и фото (8 столбцов на десктопе) */
+.mosaic-section {
+    padding-top: 150px;
+}
+
+.mosaic-section .title {
+    margin-bottom: 8px;
+}
+
+.mosaic-section .subtitle {
+    font-size: 32px;
+    margin-bottom: 64px;
+}
+
+.mosaic {
+    max-width: 934px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 10px;
+}
+
+.mosaic div {
+    aspect-ratio: 1; /* делаем ячейки квадратными */
+    border-radius: 16px;
+    overflow: hidden; /* обрезаем лишние края */
+}
+
+.mosaic .cyan {
+    background: #1cffe4;
+    border-radius: 0;
+}
+
+.mosaic .blur {
+    filter: blur(6px); /* размытие боковых иконок */
+}
+
+.mosaic img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* заполнение ячейки без искажений */
+}
+
+/* Интерфейс Work Hub на фоне точек */
+.hub-section {
+    padding-top: 150px;
+}
+
+.hub-section .title {
+    margin-bottom: 8px;
+}
+
+.hub-section .subtitle {
+    font-size: 32px;
+}
+
+.hub-wrap {
+    max-width: 688px;
+    margin: 0 auto;
+    padding: 64px 0 126px;
+    background: url("images/dots-bg.png") center top / cover no-repeat;
+}
+
+.hub-img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+/* Блок возможностей из 6 карточек */
+.ingredients-section .title {
+    margin-bottom: 60px;
+}
+
+.features {
+    max-width: 1272px;
+    margin: 0 auto;
+}
+
+.feature {
+    background: #3e3e3e;
+    border-radius: 16px;
+    padding: 32px;
+    min-height: 150px;
+    display: flex;
+    gap: 32px;
+    align-items: center;
+}
+
+.feature img {
+    flex-shrink: 0;
+}
+
+.feature h3 {
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 32px;
+    margin-bottom: 2px;
+}
+
+.feature p {
+    color: #949494;
+    font-size: 17px;
+    line-height: 24px;
+}
+
+/* Блок безопасности */
+.security-section {
+    padding-top: 160px;
+}
+
+.security-section .title {
+    font-size: 40px;
+    margin-bottom: 64px;
+}
+
+.security {
+    max-width: 904px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    text-align: center;
+    color: #949494;
+    font-size: 17px;
+    line-height: 24px;
+}
+
+.security img {
+    margin: 0 auto 34px;
+}
+
+/* Секция записей WordPress и боковой панели */
+.wp-section {
+    padding-top: 140px;
+}
+
+.wp-section .subtitle {
+    margin-bottom: 56px;
+}
+
+.wp-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr; /* слева лента записей, справа сайдбар */
+    gap: 32px;
+    align-items: start;
+}
+
+.wp-layout > *,
+.wp-posts > *,
+.sidebar > *,
+.wp-post-card > * {
+    min-width: 0;
+}
+
+.wp-posts {
+    display: grid;
+    gap: 24px;
+}
+
+.wp-post-card {
+    background: #3e3e3e;
+    border-radius: 16px;
+    padding: 28px;
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 24px;
+    align-items: center;
+}
+
+.wp-post-thumb {
+    border-radius: 12px;
+    overflow: hidden;
+    background: #292929;
+}
+
+.wp-post-thumb img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.wp-post-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 13px;
+    color: #1cffe4;
+    margin-bottom: 10px;
+}
+
+.wp-post-meta a:hover {
+    text-decoration: underline;
+}
+
+.wp-post-body h3,
+.wp-post-body h2 {
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 1.3;
+    margin-bottom: 12px;
+}
+
+.wp-post-body h3 a:hover,
+.wp-post-body h2 a:hover {
+    color: #1cffe4;
+}
+
+.wp-post-excerpt {
+    color: #bfbfbf;
+    font-size: 16px;
+    margin-bottom: 18px;
+}
+
+/* Боковая панель (sidebar.php) */
+.sidebar {
+    display: grid;
+    gap: 24px;
+}
+
+.widget {
+    background: #3e3e3e;
+    border-radius: 16px;
+    padding: 28px;
+}
+
+.widget-title,
+.widget h2,
+.widget h3 {
+    font-size: 20px;
+    font-weight: 500;
+    color: #fffef8;
+    margin-bottom: 16px;
+}
+
+.widget ul li {
+    padding: 8px 0;
+    border-bottom: 1px solid #4e4e4e;
+    font-size: 15px;
+    color: #bfbfbf;
+}
+
+.widget ul li:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.widget a:hover {
+    color: #1cffe4;
+}
+
+.search-form,
+.wp-block-search__inside-wrapper {
+    display: flex;
+    gap: 8px;
+}
+
+.search-form label {
+    flex: 1;
+}
+
+.wp-block-search__label {
+    display: block;
+    font-size: 20px;
+    font-weight: 500;
+    color: #fffef8;
+    margin-bottom: 14px;
+}
+
+.search-field,
+.wp-block-search__input {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1px solid #555151;
+    background: #292929;
+    color: #fffef8;
+    font-size: 15px;
+}
+
+.search-submit,
+.wp-block-search__button {
+    padding: 10px 16px;
+    border-radius: 10px;
+    border: none;
+    background: #1938d5;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* Страница отдельной записи и статической страницы */
+.single-section {
+    padding-top: 64px;
+}
+
+.single-article {
+    background: #3e3e3e;
+    border-radius: 16px;
+    padding: 36px;
+}
+
+.single-article h1 {
+    font-size: 36px;
+    font-weight: 500;
+    line-height: 1.25;
+    margin-bottom: 18px;
+}
+
+.single-thumb {
+    margin-bottom: 24px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.single-content p {
+    font-size: 18px;
+    line-height: 1.65;
+    color: #e4e4e4;
+    margin-bottom: 18px;
+}
+
+/* Страница ошибки 404 */
+.error-404 {
+    padding: 120px 0 80px;
+    text-align: center;
+}
+
+.error-404-code {
+    font-size: 120px;
+    font-weight: 500;
+    line-height: 1;
+    color: #1cffe4;
+    margin-bottom: 20px;
+}
+
+.error-404 h1 {
+    font-size: 36px;
+    font-weight: 400;
+    margin-bottom: 14px;
+}
+
+.error-404 p {
+    color: #949494;
+    font-size: 18px;
+    max-width: 520px;
+    margin: 0 auto 32px;
+}
+
+/* Нижний блок CTA */
+.cta {
+    padding-top: 188px;
+    padding-bottom: 16px;
+    text-align: center;
+}
+
+.cta-banner {
+    border-bottom: 1px solid #3e3e3e; /* разделительная линия под фото */
+}
+
+.cta-img {
+    width: 100%;
+    max-width: 1312px;
+    margin: 0 auto;
+}
+
+.cta h2 {
+    max-width: 620px;
+    margin: 119px auto 64px;
+    font-size: 56px;
+    font-weight: 400;
+    line-height: 64px;
+}
+
+/* Подвал сайта в 4 колонки */
+.footer {
+    padding: 200px 0 120px;
+}
+
+.partners {
+    text-align: center;
+    color: #949494;
+    font-size: 23px;
+    line-height: 32px;
+    margin-bottom: 150px;
+}
+
+.partner-icons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* перенос иконок на узком экране */
+    gap: 56px;
+    margin-top: 32px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 3fr 1fr 1fr 1fr;
+    margin-bottom: 120px;
+}
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 96px;
+}
+
+.footer-grid h3 {
+    font-size: 23px;
+    line-height: 32px;
+    color: #949494;
+    font-weight: 400;
+    margin-bottom: 24px;
+}
+
+.footer-grid li {
+    margin-bottom: 12px;
+    font-size: 15px;
+    line-height: 24px;
+}
+
+.footer-grid li:last-child {
+    margin-bottom: 0;
+}
+
+.footer-grid a:hover {
+    color: #1cffe4;
+}
+
+.footer-bottom {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    font-size: 12px;
+    line-height: 16px;
+    color: #bfbfbf;
+}
+
+.footer-legal {
+    margin-left: auto; /* прижимаем ссылки и соцсети к правому краю */
+    display: flex;
+    gap: 24px;
+}
+
+.footer-socials {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.footer-socials a:hover {
+    opacity: 0.75; /* плавный отклик при наведении на иконку */
+}
+
+/* Адаптация под планшеты */
+@media (max-width: 960px) {
+    .grid-3,
+    .footer-grid,
+    .wp-layout,
+    .wp-post-card {
+        grid-template-columns: 1fr; /* карточки в один столбец */
+        gap: 28px;
+    }
+
+    .card {
+        min-height: 0;
+    }
+
+    .footer-legal {
+        margin-left: 0;
+    }
+}
+
+/* Адаптация под мобильные экраны */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 24px;
+    }
+
+    .header {
+        position: relative; /* точка отсчета для выпадающего меню */
+        z-index: 30;
+    }
+
+    .burger {
+        display: block; /* показываем кнопку мобильного меню */
+    }
+
+    .nav {
+        display: none; /* скрытое выпадающее меню */
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        z-index: 30;
+        background: #292929;
+        border-top: 1px solid #3e3e3e;
+        border-bottom: 1px solid #3e3e3e;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav.open {
+        display: flex; /* показываем меню после клика */
+    }
+
+    .hero {
+        padding-top: 64px;
+    }
+
+    .hero h1,
+    .title,
+    .cta h2,
+    .single-article h1 {
+        font-size: 28px;
+        line-height: 1.3;
+    }
+
+    .subtitle,
+    .mosaic-section .subtitle,
+    .hub-section .subtitle {
+        font-size: 20px;
+        line-height: 1.4;
+    }
+
+    .mosaic {
+        grid-template-columns: repeat(4, 1fr); /* 4 столбца вместо 8 */
+    }
+
+    .mosaic .empty {
+        display: none; /* убираем пустые ячейки на телефонах */
+    }
+
+    .security {
+        grid-template-columns: 1fr;
+    }
+
+    .mosaic-section,
+    .hub-section,
+    .security-section,
+    .wp-section,
+    .cta,
+    .footer {
+        padding-top: 72px;
+    }
+
+    .footer {
+        padding-bottom: 48px;
+    }
+}

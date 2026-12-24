@@ -1,0 +1,280 @@
+/* Сброс стандартных отступов и общие настройки */
+* {
+    box-sizing: border-box; /* padding и border не увеличивают ширину блока */
+    margin: 0;
+    padding: 0;
+}
+
+html { scroll-behavior: smooth; } /* плавная прокрутка к якорям */
+ul { list-style: none; } /* убираем стандартные маркеры списков */
+a { color: inherit; text-decoration: none; } /* убираем подчеркивание у ссылок */
+img { display: block; max-width: 100%; height: auto; } /* картинки не выходят за пределы блока */
+
+/* Базовый шрифт и цвет для всей страницы */
+body {
+    font-family: 'Open Sans', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.55; /* межстрочный отступ, чтобы текст не слипался */
+    color: #232931;
+    background: #f5f7f6;
+}
+
+h1, h2, h3 {
+    font-family: 'Montserrat', Arial, sans-serif;
+    line-height: 1.3;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto; /* центрирование блока по середине экрана */
+    padding: 0 20px; /* внутренние отступы по бокам */
+}
+
+/* Верхняя полоса с логотипом */
+.logo-bar {
+    background: #fdf3c8;
+    border-bottom: 2px solid #e6d89c;
+    padding: 18px 0;
+}
+
+.logo-bar .container {
+    display: flex; /* выстраиваем логотип и кнопку мобильного меню в ряд */
+    align-items: center; /* выравнивание по вертикальному центру */
+    justify-content: center;
+}
+
+.logo {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 2px; /* небольшой интервал между буквами */
+}
+
+.logo i { color: #2e7d5b; }
+
+/* Кнопка мобильного меню (скрыта на больших экранах) */
+.nav-toggle {
+    display: none;
+    width: 38px;
+    height: 38px;
+    background: #2e7d5b;
+    border-radius: 4px; /* скругление углов */
+    cursor: pointer; /* иконка руки при наведении */
+    position: relative; /* точка отсчета координат для полосок */
+}
+
+.nav-toggle span,
+.nav-toggle span::before,
+.nav-toggle span::after {
+    content: "";
+    position: absolute;
+    left: 8px;
+    right: 8px;
+    height: 2px;
+    background: #ffffff;
+}
+
+.nav-toggle span { top: 18px; }
+.nav-toggle span::before { top: -7px; left: 0; right: 0; }
+.nav-toggle span::after { top: 7px; left: 0; right: 0; }
+
+/* Меню из 3 пунктов */
+.main-nav {
+    background: #d7e8d4;
+    border-bottom: 2px solid #bdd6b8;
+}
+
+#menu { display: flex; }
+
+#menu li {
+    flex: 1;
+    border-right: 1px solid #bdd6b8;
+}
+
+#menu li:last-child { border-right: none; }
+
+#menu a {
+    display: block;
+    padding: 12px;
+    text-align: center; /* выравнивание текста по центру */
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase; /* капс */
+    transition: 0.25s; /* плавный переход цвета */
+}
+
+/* Цвет пункта меню при наведении */
+#menu a:hover {
+    background: #2e7d5b;
+    color: #ffffff;
+}
+
+/* Карточка статьи: фото слева, текст справа */
+.post {
+    display: flex;
+    gap: 28px; /* отступ между картинкой и текстом */
+    margin: 32px 0;
+    padding: 24px;
+    background: #ffffff;
+    border: 1px solid #e1e6e3;
+    border-radius: 6px;
+}
+
+.post-image {
+    flex: 0 0 360px; /* фиксированная ширина блока с фото */
+    border: 2px solid #b6d3b1;
+    border-radius: 4px;
+    overflow: hidden; /* обрезаем края фото по рамке */
+    align-self: flex-start;
+}
+
+.post-image img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover; /* картинка заполняет рамку без искажений */
+}
+
+.post-content {
+    flex: 1;
+    min-height: 240px;
+    display: flex;
+    flex-direction: column;
+}
+
+.tag {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #2e7d5b;
+    margin-bottom: 6px;
+}
+
+.post-content h1,
+.post-content h2 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.post-content p { color: #444d56; }
+
+/* Второй абзац скрыт до клика по кнопке */
+.post-more {
+    display: none;
+    margin-top: 12px;
+}
+
+.post-footer {
+    margin-top: auto;
+    padding-top: 16px;
+    text-align: right;
+}
+
+.read-btn {
+    background: #f3d977;
+    border: 1px solid #d9bc52;
+    border-radius: 3px;
+    padding: 8px 24px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.read-btn:hover { background: #e6c653; }
+
+/* Средняя разделительная полоса */
+.banner {
+    background: #fdf3c8;
+    border-top: 2px solid #e6d89c;
+    border-bottom: 2px solid #e6d89c;
+    padding: 22px 0;
+}
+
+.banner-title {
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.banner-grid {
+    display: grid; /* сетка в 3 равные колонки */
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.banner-grid i {
+    display: inline-block; /* фиксируем ширину иконки, сохраняя её в строке */
+    width: 20px;
+    text-align: center;
+    color: #2e7d5b;
+    margin-right: 6px;
+}
+
+/* Подвал из 3 колонок */
+footer {
+    background: #eaeaea;
+    border-top: 2px solid #d5d8d6;
+    padding: 32px 0;
+    font-size: 14px;
+}
+
+.footer-grid {
+    display: grid; /* сетка подвала из 3 столбцов */
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.footer-col h3 {
+    font-size: 15px;
+    text-transform: uppercase; /* капс для заголовков подвала */
+    margin-bottom: 10px;
+}
+
+.footer-col p,
+.footer-col li {
+    margin-bottom: 6px;
+    color: #4f5861;
+}
+
+.footer-col a:hover { color: #2e7d5b; }
+.footer-col i { color: #2e7d5b; margin-right: 4px; }
+
+/* Адаптация под планшеты и смартфоны */
+@media (max-width: 768px) {
+    .logo-bar .container { justify-content: space-between; }
+    .nav-toggle { display: block; } /* показываем кнопку мобильного меню на небольших экранах */
+
+    #menu {
+        display: block;
+        max-height: 0; /* скрываем меню по умолчанию на узких экранах */
+        overflow: hidden; /* скрываем пункты при нулевой высоте */
+        transition: max-height 0.3s;
+    }
+
+    #menu.active { max-height: 200px; } /* плавное раскрытие списка меню */
+
+    #menu li {
+        border-right: none;
+        border-bottom: 1px solid #bdd6b8;
+    }
+
+    .post { flex-direction: column; gap: 18px; } /* на планшете фото располагается над текстом */
+    .post-image { flex: none; width: 100%; }
+    .post-image img { width: 100%; }
+    .post-content { min-height: 0; }
+    .banner-title { text-align: left; }
+    .banner-grid,
+    .footer-grid {
+        grid-template-columns: 1fr; /* колонки в один столбец */
+        text-align: left;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo { font-size: 20px; }
+    .post { margin: 22px 0; padding: 16px; }
+    .read-btn { width: 100%; } /* кнопка во всю ширину экрана */
+    .footer-grid { text-align: center; }
+}

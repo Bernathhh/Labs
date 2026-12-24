@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qatalog — Work hub</title>
+    <!-- Иконка вкладки браузера и подключённый шрифт Roboto -->
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <!-- Шапка сайта: логотип, кнопка мобильного меню и навигация -->
+    <header class="header">
+        <div class="container header-row">
+            <a href="index.html" class="brand">
+                <img src="images/logo-header.svg" alt="Qatalog" width="157" height="40">
+            </a>
+            <!-- Кнопка мобильного меню (три полоски на узких экранах) -->
+            <div class="burger"><span></span></div>
+            <nav class="nav">
+                <a href="#ingredients" class="nav-hub">
+                    Work hub
+                    <img src="images/ico-workhub.svg" alt="" width="17" height="17">
+                </a>
+                <a href="#cta" class="nav-login">Login</a>
+                <a href="#cta" class="btn">Get started</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Главный экран -->
+        <section class="hero">
+            <div class="container">
+                <h1>
+                    Work gets disjointed. Scattered. People feel isolated. Qatalog brings order
+                    to the chaos—to show folks their work in a new light.
+                </h1>
+                <img class="hero-img" src="images/hero-team.png" alt="Qatalog team" width="1376" height="531">
+            </div>
+        </section>
+
+        <!-- Пресса и 3 карточки отзывов -->
+        <section class="testimonials container">
+            <div class="press">
+                <img src="images/press-telegraph.svg" alt="The Telegraph" width="240" height="40">
+                <img src="images/press-venturebeat.svg" alt="VentureBeat" width="240" height="40">
+                <img src="images/press-techcrunch.svg" alt="TechCrunch" width="240" height="40">
+                <img src="images/press-forbes.svg" alt="Forbes" width="240" height="40">
+            </div>
+
+            <h2 class="title">You're not alone</h2>
+            <p class="subtitle">The pains of work are real</p>
+
+            <div class="grid-3">
+                <div class="card card-dark">
+                    <img src="images/brand-airbnb.svg" alt="Airbnb" width="151" height="48">
+                    <p>
+                        I recently had to jump on 10+ different calls across eight different
+                        countries to find the right owner and escalation process.
+                    </p>
+                    <div class="author">Francesca Ceseracciu<br><span>Head of Hotels EMEA</span></div>
+                </div>
+                <div class="card card-cyan">
+                    <img src="images/brand-square.svg" alt="Square" width="128" height="32">
+                    <p>
+                        We spend about 45 minutes every day invested in processes for updates
+                        and keeping everybody in sync.
+                    </p>
+                    <div class="author">Fabrizio Caracausi<br><span>Product</span></div>
+                </div>
+                <div class="card card-dark-alt">
+                    <img src="images/brand-hpe.svg" alt="Hewlett Packard Enterprise" width="115" height="48">
+                    <p>
+                        We deliver on such an expansive innovation agenda with so many projects
+                        going on at any time, it can be hard to maintain momentum.
+                    </p>
+                    <div class="author">Patrick Osborne<br><span>Vice President</span></div>
+                </div>
+            </div>
+            <!-- Точки переключения под карточками -->
+            <div class="dots"><span></span><span class="active"></span><span></span></div>
+        </section>
+
+        <!-- Сетка с иконками инструментов и фото команды -->
+        <section class="mosaic-section container">
+            <h2 class="title">It's time for a new way of work</h2>
+            <p class="subtitle">All your people, teams, and tools, and none of the noise</p>
+
+            <div class="mosaic">
+                <div class="empty"></div>
+                <div class="blur"><img src="images/mos-r1c2.svg" alt="" width="108" height="108"></div>
+                <div><img src="images/mos-r1c3.svg" alt="GitLab" width="108" height="108"></div>
+                <div><img src="images/mos-r1c4.svg" alt="Projects" width="108" height="108"></div>
+                <div><img src="images/mos-r1c5.svg" alt="Slack" width="108" height="108"></div>
+                <div class="cyan"><img src="images/avatar-1.png" alt="Team member" width="108" height="108"></div>
+                <div class="blur"><img src="images/mos-r1c7.svg" alt="" width="108" height="108"></div>
+                <div class="empty"></div>
+
+                <div class="empty"></div>
+                <div><img src="images/mos-r2c2.svg" alt="GitHub" width="108" height="108"></div>
+                <div class="blur"><img src="images/mos-r2c3.svg" alt="" width="108" height="108"></div>
+                <div class="cyan"><img src="images/avatar-2.png" alt="Team member" width="108" height="108"></div>
+                <div class="empty"></div>
+                <div><img src="images/mos-r2c6.svg" alt="Jira" width="108" height="108"></div>
+                <div><img src="images/mos-r2c7.svg" alt="Dropbox" width="108" height="108"></div>
+                <div class="blur"><img src="images/mos-r2c8.svg" alt="" width="108" height="108"></div>
+
+                <div class="blur"><img src="images/mos-r3c1.svg" alt="" width="108" height="108"></div>
+                <div class="empty"></div>
+                <div><img src="images/mos-r3c3.svg" alt="Salesforce" width="108" height="108"></div>
+                <div class="blur"><img src="images/mos-r3c4.svg" alt="" width="108" height="108"></div>
+                <div class="cyan"><img src="images/avatar-3.png" alt="Team member" width="108" height="108"></div>
+                <div><img src="images/mos-r3c6.svg" alt="Search" width="108" height="108"></div>
+                <div class="empty"></div>
+                <div class="blur"><img src="images/mos-r3c8.svg" alt="" width="108" height="108"></div>
+            </div>
+        </section>
+
+        <!-- Превью Work Hub -->
+        <section class="hub-section container">
+            <h2 class="title">Visibility that centers your day</h2>
+            <p class="subtitle">A front page for work</p>
+            <div class="hub-wrap">
+                <img class="hub-img" src="images/workhub-ui.png" alt="Qatalog Work Hub" width="1376" height="994">
+            </div>
+        </section>
+
+        <!-- 6 карточек возможностей -->
+        <section class="ingredients-section container" id="ingredients">
+            <h2 class="title">The critical ingredients of a work hub</h2>
+            <div class="grid-3 features">
+                <div class="feature">
+                    <img src="images/ing-directory.svg" alt="" width="80" height="80">
+                    <div>
+                        <h3>Directory</h3>
+                        <p>Find work info on all your people and teams</p>
+                    </div>
+                </div>
+                <div class="feature">
+                    <img src="images/ing-projects.svg" alt="" width="80" height="80">
+                    <div>
+                        <h3>Projects</h3>
+                        <p>Track activity across teams and tools</p>
+                    </div>
+                </div>
+                <div class="feature">
+                    <img src="images/ing-search.svg" alt="" width="80" height="80">
+                    <div>
+                        <h3>Search</h3>
+                        <p>Search across all your connected tools</p>
+                    </div>
+                </div>
+                <div class="feature">
+                    <img src="images/ing-goals.svg" alt="" width="80" height="80">
+                    <div>
+                        <h3>Goals</h3>
+                        <p>Set and track goals that are visible to everyone</p>
+                    </div>
+                </div>
+                <div class="feature">
+                    <img src="images/ing-posts.svg" alt="" width="80" height="80">
+                    <div>
+                        <h3>Posts</h3>
+                        <p>Share one-to-many posts in the right channels</p>
+                    </div>
+                </div>
+                <div class="feature">
+                    <img src="images/ing-workflows.svg" alt="" width="80" height="80">
+                    <div>
+                        <h3>Workflows</h3>
+                        <p>Easily document, assign, and track processes</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Безопасность -->
+        <section class="security-section container">
+            <h2 class="title">Secure and private</h2>
+            <div class="security">
+                <div><img src="images/sec-gdpr.svg" alt="" width="64" height="64">GDPR &amp; CCPA compliant</div>
+                <div><img src="images/sec-pentest.svg" alt="" width="64" height="64">Pen-tested</div>
+                <div><img src="images/sec-ssl.svg" alt="" width="64" height="64">SSL-Certified</div>
+            </div>
+        </section>
+
+        <!-- Нижний CTA -->
+        <section class="cta container" id="cta">
+            <div class="cta-banner">
+                <img class="cta-img" src="images/cta-team.png" alt="Connected team" width="1376" height="652">
+            </div>
+            <h2>The missing connectivity for your team.</h2>
+            <a href="#top" class="btn btn-cta">Set up my work hub</a>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="partners">
+                <p>Official Partner</p>
+                <div class="partner-icons">
+                    <img src="images/part-ms.svg" alt="Microsoft" width="40" height="40">
+                    <img src="images/part-github.svg" alt="GitHub" width="40" height="40">
+                    <img src="images/part-drive.svg" alt="Google Cloud" width="40" height="40">
+                    <img src="images/part-gitlab.svg" alt="GitLab" width="40" height="40">
+                    <img src="images/part-jira.svg" alt="Asana" width="40" height="40">
+                    <img src="images/part-dropbox.svg" alt="Box" width="40" height="40">
+                    <img src="images/part-slack.svg" alt="LaunchDarkly" width="40" height="40">
+                </div>
+            </div>
+
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="images/logo-footer.svg" alt="Qatalog" width="96" height="96">
+                    <img src="images/salesforce-partner.svg" alt="A Salesforce Ventures company" width="249" height="56">
+                </div>
+                <div>
+                    <h3>Product</h3>
+                    <ul>
+                        <li><a href="#">Directory</a></li>
+                        <li><a href="#">Projects</a></li>
+                        <li><a href="#">Search</a></li>
+                        <li><a href="#">Workflows</a></li>
+                        <li><a href="#">Goals</a></li>
+                        <li><a href="#">Posts</a></li>
+                        <li><a href="#">Integrations</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="#">Who we are</a></li>
+                        <li><a href="#">Manifesto</a></li>
+                        <li><a href="#">Our language</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Newsroom</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact sales</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Help center</a></li>
+                        <li><a href="#">Templates</a></li>
+                        <li><a href="#">Newsletter</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>Copyright &copy; 2021 Qatalog Ltd. All rights reserved.</span>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+                <!-- Отдельные кликабельные иконки соцсетей -->
+                <div class="footer-socials">
+                    <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+                        <img src="images/soc-facebook.svg" alt="Facebook" width="32" height="32">
+                    </a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+                        <img src="images/soc-instagram.svg" alt="Instagram" width="32" height="32">
+                    </a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter">
+                        <img src="images/soc-twitter.svg" alt="Twitter" width="32" height="32">
+                    </a>
+                    <a href="https://wellfound.com" target="_blank" rel="noopener" aria-label="AngelList">
+                        <img src="images/soc-angellist.svg" alt="AngelList" width="32" height="32">
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">
+                        <img src="images/soc-linkedin.svg" alt="LinkedIn" width="32" height="32">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Скрипт для открытия и закрытия мобильного меню -->
+    <script src="script.js"></script>
+</body>
+</html>

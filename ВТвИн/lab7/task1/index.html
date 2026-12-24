@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Метатеги для поисковых систем -->
+    <meta name="description" content="Сравнение Нью-Йорка и Варшавы: почему столицу Польши называют европейским Нью-Йорком — небоскрёбы, ритм и маршруты.">
+    <meta name="keywords" content="Нью-Йорк, Варшава, европейский Нью-Йорк, путешествия, небоскрёбы Варшавы, Манхэттен, туризм">
+    <title>Waypoint — Нью-Йорк и Варшава</title>
+
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <!-- Иконка сайта во вкладке браузера (favicon) -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <!-- Подключаем шрифты, иконки Font Awesome и стили -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Шапка: логотип, кнопка мобильного меню и меню из 3 пунктов -->
+    <header>
+        <div class="logo-bar">
+            <div class="container">
+                <a class="logo" href="index.html">
+                    <i class="fas fa-compass"></i> WAYPOINT
+                </a>
+                <!-- Кнопка мобильного меню (три полоски на телефонах) -->
+                <div class="nav-toggle"><span></span></div>
+            </div>
+        </div>
+
+        <nav class="main-nav">
+            <div class="container">
+                <ul id="menu">
+                    <li><a href="#ny"><i class="fas fa-city"></i> Нью-Йорк</a></li>
+                    <li><a href="#warsaw"><i class="fas fa-building"></i> Варшава</a></li>
+                    <li><a href="#contacts"><i class="fas fa-envelope"></i> Контакты</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Первая статья: Нью-Йорк -->
+    <main class="container">
+        <article class="post" id="ny">
+            <!-- Картинка статьи слева -->
+            <div class="post-image">
+                <img src="images/new-york.jpg" alt="Нью-Йорк — небоскрёбы Манхэттена" width="360" height="240">
+            </div>
+            <!-- Текст статьи и кнопка раскрытия справа -->
+            <div class="post-content">
+                <span class="tag"><i class="fas fa-flag-usa"></i> США &bull; Классика мегаполисов</span>
+                <h1>Нью-Йорк: эталон вертикального города</h1>
+                <p>
+                    Манхэттен задал мировой стандарт мегаполиса: прямая сетка авеню, небоскрёбы
+                    Мидтауна, жёлтые такси, Бруклинский мост и деловая жизнь, которая не замирает
+                    даже ночью.
+                </p>
+                <!-- Скрытый абзац, который открывается кнопкой -->
+                <p class="post-more">
+                    Главный баланс в такой плотной застройке дают Центральный парк и набережные
+                    Гудзона, которые делают каменные кварталы удобными для прогулок.
+                </p>
+                <div class="post-footer">
+                    <button type="button" class="read-btn">read...</button>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <!-- Жёлтая разделительная полоса между статьями -->
+    <div class="banner">
+        <div class="container">
+            <p class="banner-title">Почему Варшаву называют европейским Нью-Йорком</p>
+            <div class="banner-grid">
+                <div><i class="fas fa-building"></i> Быстро растущий скайлайн</div>
+                <div><i class="fas fa-bolt"></i> Деловой ритм и широкие проспекты</div>
+                <div><i class="fas fa-tree"></i> Парки прямо среди высоток</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Вторая статья: Варшава -->
+    <div class="container">
+        <article class="post" id="warsaw">
+            <div class="post-image">
+                <img src="images/warsaw.jpg" alt="Варшава — небоскрёбы и Дворец культуры" width="360" height="240">
+            </div>
+            <div class="post-content">
+                <span class="tag"><i class="fas fa-globe-europe"></i> Польша &bull; Европейский Нью-Йорк</span>
+                <h2>Варшава: европейский Нью-Йорк со Старым городом</h2>
+                <p>
+                    Деловой центр Варшавы вокруг Рондо ОНЗ превратился в самый высокий квартал
+                    небоскрёбов в ЕС с башней Varso Tower, широкими улицами и атмосферой большого
+                    финансового центра — совсем как на Манхэттене.
+                </p>
+                <p class="post-more">
+                    При этом в десяти минутах от стеклянных башен сохранились уютные улочки Старого
+                    города, зелёный парк Лазенки и набережная Вислы.
+                </p>
+                <div class="post-footer">
+                    <button type="button" class="read-btn">read...</button>
+                </div>
+            </div>
+        </article>
+    </div>
+
+    <!-- Подвал с тремя колонками -->
+    <footer id="contacts">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3>О проекте</h3>
+                <p>Waypoint — путеводитель по ярким городам и их архитектуре.</p>
+                <p>&copy; 2026 Waypoint</p>
+            </div>
+            <div class="footer-col">
+                <h3>Города</h3>
+                <ul>
+                    <li><a href="#ny"><i class="fas fa-angle-right"></i> Нью-Йорк, США</a></li>
+                    <li><a href="#warsaw"><i class="fas fa-angle-right"></i> Варшава, Польша</a></li>
+                    <li><a href="index.html"><i class="fas fa-angle-right"></i> Наверх</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Контакты</h3>
+                <ul>
+                    <li><a href="mailto:hello@waypoint.by"><i class="fas fa-envelope"></i> hello@waypoint.by</a></li>
+                    <li><a href="https://t.me" target="_blank"><i class="fab fa-telegram-plane"></i> Telegram</a></li>
+                    <li><a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i> Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Подключаем скрипт для кнопки мобильного меню и раскрытия текста -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40.00 40.00" fill="none">
+<g transform="matrix(1.0000,0.0000,0.0000,1.0000,0.00,0.00)">
+<path d="M18.95,0.00L0.00,0.00 L0.00,18.95 L18.95,18.95 L18.95,0.00 Z" fill="#f25022" fill-rule="evenodd"/>
+</g>
+<g transform="matrix(1.0000,0.0000,0.0000,1.0000,0.00,21.05)">
+<path d="M18.95,0.00L0.00,0.00 L0.00,18.95 L18.95,18.95 L18.95,0.00 Z" fill="#00a4ef" fill-rule="evenodd"/>
+</g>
+<g transform="matrix(1.0000,0.0000,0.0000,1.0000,21.05,0.00)">
+<path d="M18.95,0.00L0.00,0.00 L0.00,18.95 L18.95,18.95 L18.95,0.00 Z" fill="#7fba00" fill-rule="evenodd"/>
+</g>
+<g transform="matrix(1.0000,0.0000,0.0000,1.0000,21.05,21.05)">
+<path d="M18.95,0.00L0.00,0.00 L0.00,18.95 L18.95,18.95 L18.95,0.00 Z" fill="#ffb900" fill-rule="evenodd"/>
+</g>
+</svg>
