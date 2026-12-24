@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "\\\\psf\\Home\\Desktop\\Labs\\\u041E\u0410\u0438\u041F\\Lab8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F8E47730-3BCD-42E1-A1E4-BDEC16B9B5EC}|Lab8.vcxproj|\\\\psf\\Home\\Desktop\\Labs\\\u041E\u0410\u0438\u041F\\Lab8\\Lab8.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Lab8.cpp",
+              "DocumentMoniker": "\\\\psf\\Home\\Desktop\\Labs\\\u041E\u0410\u0438\u041F\\Lab8\\Lab8.cpp",
+              "RelativeDocumentMoniker": "Lab8.cpp",
+              "ToolTip": "\\\\psf\\Home\\Desktop\\Labs\\\u041E\u0410\u0438\u041F\\Lab8\\Lab8.cpp",
+              "RelativeToolTip": "Lab8.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-10T18:29:40.486Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
